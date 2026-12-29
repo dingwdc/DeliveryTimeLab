@@ -1,0 +1,19 @@
+{
+  "name": "美团与 INFORMS TSL 数据驱动研究挑战赛运单表",
+  "publisher": "美团（Meituan）",
+  "repository": "https://github.com/meituan/Meituan-INFORMS-TSL-Research-Challenge",
+  "commit": "1f9b4288cee5a78d1e5da007fc306bbaa662fc6d",
+  "download": "https://raw.githubusercontent.com/meituan/Meituan-INFORMS-TSL-Research-Challenge/1f9b4288cee5a78d1e5da007fc306bbaa662fc6d/all_waybill_info_meituan_0322.csv.zip",
+  "archive_bytes": 38763754,
+  "sha256": "38b51431a12dd7e73deb4fc750b1275067fbc29cfce2c4b4492339738c988ce2",
+  "member": "all_waybill_info_meituan_0322.csv",
+  "member_bytes": 121698401,
+  "member_sha256": "1d31aac21e17c11aec6ab0033d4040c03aea5bab1dfd60aa11e74d766bbd2c04",
+  "accessed_utc": "2026-12-28",
+  "period": "2022-10-17 至 2022-10-24",
+  "license": "https://github.com/meituan/Meituan-INFORMS-TSL-Research-Challenge/blob/1f9b4288cee5a78d1e5da007fc306bbaa662fc6d/License.txt",
+  "terms": "CC BY-NC 4.0。发布者另声明未经许可不得向第三方分发数据集，限非商业学术研究等用途。原始文件及逐单衍生数据仅本地保存。",
+  "acknowledgement": "本研究由美团提供数据支持。 This research was supported by data provided by Meituan.",
+  "corrections": "https://github.com/meituan/Meituan-INFORMS-TSL-Research-Challenge/blob/1f9b4288cee5a78d1e5da007fc306bbaa662fc6d/tsl_meituan_2024_data_report_20241015.pdf",
+  "paper": "https://doi.org/10.2139/ssrn.5696423"
+}

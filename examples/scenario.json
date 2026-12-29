@@ -1,0 +1,12 @@
+{
+  "shop_km": 0.5,
+  "drop_km": 1.5,
+  "active": 1,
+  "picked": 0,
+  "simultaneous": 0,
+  "hour": 12,
+  "weekend": 0,
+  "merchant_15": 1,
+  "area_15": 88,
+  "age_min": 3.2
+}
